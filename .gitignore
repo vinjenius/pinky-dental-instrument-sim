@@ -1,0 +1,17 @@
+# Virtualenv and caches
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.egg-info/
+.pytest_cache/
+
+# Raw per-frame renderer dumps (summary montages and tracking plots are kept)
+frame_*.png
+v2_frame_*.png
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

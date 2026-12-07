@@ -1,0 +1,12 @@
+{
+  "lpf_order": 0,
+  "fc": null,
+  "notch": [
+    8.8,
+    11.2
+  ],
+  "notch_q": 1.5,
+  "deadband_deg": 0.0,
+  "kp": 0.3,
+  "kd": 1.0
+}

@@ -1,0 +1,31 @@
+URDF: /workspace/dental_neck/dental_instrument_v6.urdf {'handle_g': 41.3, 'neck_g': 4.048, 'tip_link_g': 1.213, 'rod_g': 0.222}
+pod {'drive': 'pod', 'tip_rms_free_mm': 0.362, 'tip_max_free_mm': 1.047, 'tip_p99_free_mm': 0.929, 'bend_rms_deg': 0.868, 'roll_rms_deg': 0.458, 'ext_rms_mm': 0.148, 'tip_side_z_4N_max_mm': 0.157, 'tip_side_y_4N_max_mm': 0.32, 'tip_axial_3N_max_mm': 0.187, 'tip_pullout_4N_max_mm': 0.355, 'peak_bend_tau_mNm': np.float64(62.635), 'peak_roll_tau_mNm': np.float64(53.127), 'peak_chamber_bar_g': np.float64(1.728), 'peak_wire_N': np.float64(14.835), 'peak_clamp_N': np.float64(3.5), 'air_used_Nl_10s': np.float64(0.215), 'lock_fraction_hold': 0.957, 'false_triggers': [], 'worst_loaded_mm': 0.355}
+arm {'drive': 'arm', 'tip_rms_free_mm': 0.472, 'tip_max_free_mm': 1.846, 'tip_p99_free_mm': 1.043, 'bend_rms_deg': 1.151, 'roll_rms_deg': 0.503, 'ext_rms_mm': 0.195, 'tip_side_z_4N_max_mm': 0.309, 'tip_side_y_4N_max_mm': 0.471, 'tip_axial_3N_max_mm': 0.319, 'tip_pullout_4N_max_mm': 0.485, 'peak_bend_tau_mNm': np.float64(62.647), 'peak_roll_tau_mNm': 55.346, 'peak_chamber_bar_g': np.float64(1.713), 'peak_wire_N': np.float64(15.094), 'peak_clamp_N': np.float64(3.5), 'air_used_Nl_10s': np.float64(0.33), 'lock_fraction_hold': 0.957, 'false_triggers': [], 'worst_loaded_mm': 0.485}
+  release                          trig release          pre-event False park 11.00000000000001 ms  final -0.00 mm
+  signal_loss                      trig signal_loss      pre-event False park 15.000000000000014 ms  final -0.00 mm
+  power_loss                       trig power_loss       pre-event False park 14.649999999999942 ms  final -0.00 mm
+  air_loss                         trig air_loss         pre-event False park 16.000000000000014 ms  final -0.00 mm
+  release +4N                      trig release          pre-event False park 10.000000000000009 ms  final -0.00 mm
+  power_loss +4N                   trig power_loss       pre-event False park 12.399999999999967 ms  final -0.00 mm
+  air_loss +4N                     trig air_loss         pre-event False park 14.000000000000012 ms  final -0.00 mm
+  release -4N                      trig release          pre-event False park 20.000000000000018 ms  final -0.00 mm
+  signal_loss -4N                  trig signal_loss      pre-event False park 22.00000000000002 ms  final -0.00 mm
+  power_loss -4N                   trig power_loss       pre-event False park 21.850000000000037 ms  final -0.00 mm
+  air_loss -4N                     trig air_loss         pre-event False park 24.00000000000002 ms  final -0.00 mm
+  release -5.9N                    trig release          pre-event False park 26.00000000000002 ms  final -0.00 mm
+  power_loss -5.9N                 trig power_loss       pre-event False park 28.49999999999997 ms  final -0.00 mm
+  air_loss -5.9N                   trig air_loss         pre-event False park 32.00000000000003 ms  final -0.00 mm
+  power_loss +5.9N                 trig power_loss       pre-event False park 11.750000000000039 ms  final -0.00 mm
+  power_loss +5.9N (load 0-100 ms, before engage) trig power_loss       pre-event False park 11.349999999999971 ms  final -0.00 mm
+  power_loss -5.9N (load 0-100 ms, before engage) trig power_loss       pre-event False park 30.00000000000003 ms  final -0.00 mm
+  release -5.9N (load 0-100 ms, before engage) trig release          pre-event False park 27.000000000000025 ms  final -0.00 mm
+  air_loss -5.9N (load 0-100 ms, before engage) trig air_loss         pre-event False park 34.00000000000003 ms  final -0.00 mm
+  power_loss +4N (load 0-100 ms, before engage) trig power_loss       pre-event False park 12.050000000000004 ms  final -0.00 mm
+  power_loss +5.9N (load step at t=0) trig position_fault   pre-event True  park 12.00000000000001 ms  final -0.00 mm
+  power_loss -5.9N (load step at t=0) trig power_loss       pre-event False park 30.449999999999978 ms  final -0.00 mm
+  side_trip                        trig side_overforce   pre-event False park 12.00000000000001 ms  final -0.00 mm
+  axial_trip                       trig axial_overforce  pre-event False park 9.999999999999787 ms  final -0.00 mm
+  axial_yield                      trig position_fault   pre-event False park 8.000000000000007 ms  final -0.00 mm
+  spike                            trig force_spike      pre-event False park 13.00000000000001 ms  final -0.00 mm
+collision {'poses': 250, 'contact_points': 0, 'min_clearance_mm': {'rod-handle': 12.783803598357109, 'rod-neck': 0.800926292461611, 'tiplink-handle': 7.012242087798041}}
+done in 38 s

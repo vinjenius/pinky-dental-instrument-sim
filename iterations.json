@@ -1,0 +1,312 @@
+{
+  "v0_naive": {
+    "config": {
+      "lpf_order": 0,
+      "fc": null,
+      "deadband_deg": 0.0,
+      "kp": 0.1,
+      "kd": 1.0
+    },
+    "metrics": {
+      "bend": {
+        "rms_err_deg": 0.9121052173815245,
+        "max_err_deg": 2.8689313434898764,
+        "servo_rms_deg": 0.5484743228794111,
+        "servo_max_deg": 1.9592738789430229,
+        "tremor_atten_dB": 1.2262058937518572,
+        "peak_torque_mNm": 9.619932295759412,
+        "torque_limit_mNm": 30.0,
+        "torque_saturated_pct": 0.0,
+        "limit_hits": 0,
+        "range_deg": [
+          -29.489724507580522,
+          31.078712603818907
+        ]
+      },
+      "roll": {
+        "rms_err_deg": 1.6045981296768126,
+        "max_err_deg": 4.9828157961877615,
+        "servo_rms_deg": 1.248119697621954,
+        "servo_max_deg": 6.042377288821061,
+        "tremor_atten_dB": 2.122138431202545,
+        "peak_torque_mNm": 5.902486303966746,
+        "torque_limit_mNm": 20.0,
+        "torque_saturated_pct": 0.0,
+        "limit_hits": 0,
+        "range_deg": [
+          -50.034771747416784,
+          50.509675154537184
+        ]
+      },
+      "tip_err_rms_mm": 0.42905368133336685,
+      "tip_err_max_mm": 1.2757112920219367,
+      "bend_err_under_load_max_deg": 1.866641783592705,
+      "self_contact_points": 0,
+      "min_tip_handle_clearance_mm": 7.503048313409189,
+      "tendon": {
+        "cable_travel_mm": 2.6427966259526094,
+        "cable_travel_full_range_mm": 3.926990816987242,
+        "drum_rotation_deg": 75.7105463892493,
+        "peak_net_tension_N": 3.8479729183037645,
+        "preload_per_strand_N": 2.8859796887278235,
+        "peak_strand_tension_N": 4.809966147879706,
+        "tensioner_force_N": 5.771959377455647,
+        "drum_torque_mNm": 7.695945836607529,
+        "stretch_um": 226.82367067844086,
+        "stretch_angle_err_deg": 5.198415609415977,
+        "stiffness_Nmm_per_mm": 21.205750411731096
+      },
+      "score": 1.5138295160103292
+    }
+  },
+  "v1_lpf1": {
+    "config": {
+      "lpf_order": 1,
+      "fc": 4.0,
+      "deadband_deg": 0.3,
+      "kp": 0.3,
+      "kd": 1.0
+    },
+    "metrics": {
+      "bend": {
+        "rms_err_deg": 1.518993478070284,
+        "max_err_deg": 3.5539513147277564,
+        "servo_rms_deg": 0.0840257332865682,
+        "servo_max_deg": 0.24525301573016733,
+        "tremor_atten_dB": 9.617615571957307,
+        "peak_torque_mNm": 9.43351540784264,
+        "torque_limit_mNm": 30.0,
+        "torque_saturated_pct": 0.0,
+        "limit_hits": 0,
+        "range_deg": [
+          -28.061347969876685,
+          29.84501048124622
+        ]
+      },
+      "roll": {
+        "rms_err_deg": 1.644475470711461,
+        "max_err_deg": 3.970967778132474,
+        "servo_rms_deg": 0.11941638349621266,
+        "servo_max_deg": 0.39517637581387177,
+        "tremor_atten_dB": 9.78139581694132,
+        "peak_torque_mNm": 5.615186347946104,
+        "torque_limit_mNm": 20.0,
+        "torque_saturated_pct": 0.0,
+        "limit_hits": 0,
+        "range_deg": [
+          -48.499987430849764,
+          48.68659302860904
+        ]
+      },
+      "tip_err_rms_mm": 0.62904141483858,
+      "tip_err_max_mm": 1.3441419752677632,
+      "bend_err_under_load_max_deg": 0.2336105736460219,
+      "self_contact_points": 0,
+      "min_tip_handle_clearance_mm": 7.556052159051899,
+      "tendon": {
+        "cable_travel_mm": 2.5266415320303466,
+        "cable_travel_full_range_mm": 3.926990816987242,
+        "drum_rotation_deg": 72.38294806390363,
+        "peak_net_tension_N": 3.773406163137056,
+        "preload_per_strand_N": 2.830054622352792,
+        "peak_strand_tension_N": 4.71675770392132,
+        "tensioner_force_N": 5.660109244705584,
+        "drum_torque_mNm": 7.546812326274112,
+        "stretch_um": 222.42823820617983,
+        "stretch_angle_err_deg": 5.0976797174978525,
+        "stiffness_Nmm_per_mm": 21.205750411731096
+      },
+      "score": 2.135671779587082
+    }
+  },
+  "v2_butter2": {
+    "config": {
+      "lpf_order": 2,
+      "fc": 3.0,
+      "deadband_deg": 0.15,
+      "kp": 0.6,
+      "kd": 1.0
+    },
+    "metrics": {
+      "bend": {
+        "rms_err_deg": 2.4284813282707107,
+        "max_err_deg": 5.128530829163292,
+        "servo_rms_deg": 0.020565269762544747,
+        "servo_max_deg": 0.04849764759397335,
+        "tremor_atten_dB": 20.196661441763297,
+        "peak_torque_mNm": 9.245211476034973,
+        "torque_limit_mNm": 30.0,
+        "torque_saturated_pct": 0.0,
+        "limit_hits": 0,
+        "range_deg": [
+          -27.859531100144167,
+          29.60116011684332
+        ]
+      },
+      "roll": {
+        "rms_err_deg": 2.5505409832537915,
+        "max_err_deg": 3.998458802207102,
+        "servo_rms_deg": 0.022385806141123933,
+        "servo_max_deg": 0.0516354906108738,
+        "tremor_atten_dB": 20.414704889744772,
+        "peak_torque_mNm": 5.549840900255743,
+        "torque_limit_mNm": 20.0,
+        "torque_saturated_pct": 0.0,
+        "limit_hits": 0,
+        "range_deg": [
+          -48.03657125864938,
+          48.068082032368785
+        ]
+      },
+      "tip_err_rms_mm": 1.0015620932148164,
+      "tip_err_max_mm": 1.9430498632738604,
+      "bend_err_under_load_max_deg": 0.04269925397087526,
+      "self_contact_points": 0,
+      "min_tip_handle_clearance_mm": 7.556772454753231,
+      "tendon": {
+        "cable_travel_mm": 2.507195630520548,
+        "cable_travel_full_range_mm": 3.926990816987242,
+        "drum_rotation_deg": 71.82586402123437,
+        "peak_net_tension_N": 3.6980845904139894,
+        "preload_per_strand_N": 2.773563442810492,
+        "peak_strand_tension_N": 4.622605738017487,
+        "tensioner_force_N": 5.547126885620984,
+        "drum_torque_mNm": 7.396169180827979,
+        "stretch_um": 217.9883120505014,
+        "stretch_angle_err_deg": 4.995924105469806,
+        "stiffness_Nmm_per_mm": 21.205750411731096
+      },
+      "score": 3.3849341969908826
+    }
+  },
+  "v3_notch": {
+    "config": {
+      "lpf_order": 2,
+      "fc": 6.0,
+      "notch": [
+        8.8,
+        11.2
+      ],
+      "notch_q": 1.2,
+      "deadband_deg": 0.1,
+      "kp": 0.6,
+      "kd": 1.0
+    },
+    "metrics": {
+      "bend": {
+        "rms_err_deg": 2.055172750283201,
+        "max_err_deg": 4.24875675184636,
+        "servo_rms_deg": 0.020215946656186472,
+        "servo_max_deg": 0.043264086937881974,
+        "tremor_atten_dB": 34.40845595054441,
+        "peak_torque_mNm": 9.291247960358213,
+        "torque_limit_mNm": 30.0,
+        "torque_saturated_pct": 0.0,
+        "limit_hits": 0,
+        "range_deg": [
+          -27.72367561332231,
+          29.514289575990134
+        ]
+      },
+      "roll": {
+        "rms_err_deg": 2.1620589071923217,
+        "max_err_deg": 3.190722229240282,
+        "servo_rms_deg": 0.02129699083186007,
+        "servo_max_deg": 0.03725875580092186,
+        "tremor_atten_dB": 31.018965304841174,
+        "peak_torque_mNm": 5.532153133102177,
+        "torque_limit_mNm": 20.0,
+        "torque_saturated_pct": 0.0,
+        "limit_hits": 0,
+        "range_deg": [
+          -47.91715258861751,
+          47.974514024908764
+        ]
+      },
+      "tip_err_rms_mm": 0.8474943646378683,
+      "tip_err_max_mm": 1.6115691903498177,
+      "bend_err_under_load_max_deg": 0.039326046961901895,
+      "self_contact_points": 0,
+      "min_tip_handle_clearance_mm": 7.556674781385143,
+      "tendon": {
+        "cable_travel_mm": 2.4974773742385046,
+        "cable_travel_full_range_mm": 3.926990816987242,
+        "drum_rotation_deg": 71.54745648664057,
+        "peak_net_tension_N": 3.716499184143285,
+        "preload_per_strand_N": 2.7873743881074637,
+        "peak_strand_tension_N": 4.645623980179106,
+        "tensioner_force_N": 5.5747487762149275,
+        "drum_torque_mNm": 7.432998368286571,
+        "stretch_um": 219.07378376051858,
+        "stretch_angle_err_deg": 5.020801284575739,
+        "stiffness_Nmm_per_mm": 21.205750411731096
+      },
+      "score": 2.8659448404803216
+    }
+  },
+  "v4_best": {
+    "config": {
+      "lpf_order": 0,
+      "fc": null,
+      "notch": [
+        8.8,
+        11.2
+      ],
+      "notch_q": 1.5,
+      "deadband_deg": 0.0,
+      "kp": 0.3,
+      "kd": 1.0
+    },
+    "metrics": {
+      "bend": {
+        "rms_err_deg": 0.7322866534277462,
+        "max_err_deg": 1.7292432001962346,
+        "servo_rms_deg": 0.09182164612407176,
+        "servo_max_deg": 0.326654550604097,
+        "tremor_atten_dB": 20.972481421827393,
+        "peak_torque_mNm": 9.595984645888626,
+        "torque_limit_mNm": 30.0,
+        "torque_saturated_pct": 0.0,
+        "limit_hits": 0,
+        "range_deg": [
+          -27.97871575162882,
+          29.825880164151787
+        ]
+      },
+      "roll": {
+        "rms_err_deg": 0.7919118293428364,
+        "max_err_deg": 1.7699816426305848,
+        "servo_rms_deg": 0.17148771955937867,
+        "servo_max_deg": 0.7174764758066416,
+        "tremor_atten_dB": 20.017587678506498,
+        "peak_torque_mNm": 5.680045030133285,
+        "torque_limit_mNm": 20.0,
+        "torque_saturated_pct": 0.0,
+        "limit_hits": 0,
+        "range_deg": [
+          -48.228531741305915,
+          48.50855044464137
+        ]
+      },
+      "tip_err_rms_mm": 0.3028744430619115,
+      "tip_err_max_mm": 0.6340659457064165,
+      "bend_err_under_load_max_deg": 0.3244617869799846,
+      "self_contact_points": 0,
+      "min_tip_handle_clearance_mm": 7.55502811895889,
+      "tendon": {
+        "cable_travel_mm": 2.522201303788097,
+        "cable_travel_full_range_mm": 3.926990816987242,
+        "drum_rotation_deg": 72.25574489472577,
+        "peak_net_tension_N": 3.83839385835545,
+        "preload_per_strand_N": 2.8787953937665876,
+        "peak_strand_tension_N": 4.797992322944313,
+        "tensioner_force_N": 5.757590787533175,
+        "drum_torque_mNm": 7.6767877167109,
+        "stretch_um": 226.25902077438613,
+        "stretch_angle_err_deg": 5.185474786854056,
+        "stiffness_Nmm_per_mm": 21.205750411731096
+      },
+      "score": 1.02925358943131
+    }
+  }
+}

@@ -1,0 +1,45 @@
+=== error budget ===
+BASE (all sources on)                            track RMS 0.432 max 0.933 | load max 1.514 mean 1.338 mm | tau 17.8 mN*m T 7.14 N | K 4.6 mN*m/deg
+ALL sources off (servo residual)                 track RMS 0.055 max 0.107 | load max 0.055 mean 0.054 mm | tau 10.2 mN*m T 0.00 N | K 92.5 mN*m/deg
+off: Cable stretch (0.3 mm rope)                 track RMS 0.427 max 0.927 | load max 0.476 mean 0.307 mm | tau 10.8 mN*m T 0.00 N | K 92.5 mN*m/deg
+off: Gearhead backlash (assumed 0.8 deg)         track RMS 0.382 max 0.801 | load max 1.299 mean 1.129 mm | tau 15.4 mN*m T 6.17 N | K 4.6 mN*m/deg
+off: Rod bending + guide play @ full reach       track RMS 0.432 max 0.933 | load max 1.470 mean 1.294 mm | tau 17.8 mN*m T 7.14 N | K 4.6 mN*m/deg
+off: Push-wire compliance                        track RMS 0.432 max 0.933 | load max 1.513 mean 1.337 mm | tau 17.8 mN*m T 7.14 N | K 4.6 mN*m/deg
+off: Tremor filter (lag + residual tremor)       track RMS 0.190 max 0.287 | load max 1.378 mean 1.341 mm | tau 17.8 mN*m T 7.14 N | K 4.6 mN*m/deg
+off: Actuator speed cap                          track RMS 0.432 max 0.933 | load max 1.514 mean 1.338 mm | tau 17.8 mN*m T 7.14 N | K 4.6 mN*m/deg
+off: Pinky pressure crosstalk (after comp.)      track RMS 0.432 max 0.934 | load max 1.513 mean 1.338 mm | tau 17.8 mN*m T 7.14 N | K 4.6 mN*m/deg
+=== fixes ===
+A  baseline: 0.3 mm cable, r 2.5, 4.5 N lock     track RMS 0.432 max 0.933 | load max 1.514 mean 1.338 mm | tau 17.8 mN*m T 7.14 N | K 4.6 mN*m/deg
+B  0.45 mm cable                                 track RMS 0.431 max 0.929 | load max 0.890 mean 0.734 mm | tau 13.0 mN*m T 5.21 N | K 10.4 mN*m/deg
+C  0.6 mm cable                                  track RMS 0.430 max 0.929 | load max 0.684 mean 0.523 mm | tau 10.2 mN*m T 4.07 N | K 18.5 mN*m/deg
+D  pulley r 3.5 mm (0.3 cable)                   track RMS 0.431 max 0.929 | load max 0.958 mean 0.805 mm | tau 13.6 mN*m T 3.89 N | K 9.1 mN*m/deg
+E  low preload 1.5 N (slack check)               track RMS 0.432 max 0.933 | load max 1.812 mean 1.582 mm | tau 15.5 mN*m T 6.22 N | K 4.6 mN*m/deg
+F  high preload 9 N                              track RMS 0.432 max 0.933 | load max 1.514 mean 1.338 mm | tau 17.8 mN*m T 7.14 N | K 4.6 mN*m/deg
+G  joint encoder + closed loop (0.3 cable)       track RMS 0.334 max 0.737 | load max 0.246 mean 0.099 mm | tau 18.0 mN*m T 7.18 N | K 4.6 mN*m/deg
+H  0.45 cable + encoder                          track RMS 0.334 max 0.738 | load max 0.234 mean 0.099 mm | tau 13.4 mN*m T 5.36 N | K 10.4 mN*m/deg
+I  micro bevel gear 1:2 + torque shaft           track RMS 0.452 max 0.973 | load max 0.725 mean 0.565 mm | tau 10.2 mN*m T 0.00 N | K 19.2 mN*m/deg
+J  worm 20:1 at joint (self-locking)             track RMS 0.391 max 0.814 | load max 0.351 mean 0.184 mm | tau 12.0 mN*m T 0.00 N | K 87.3 mN*m/deg
+K  rigid push-rod + crank (pinned)               track RMS 0.485 max 1.030 | load max 0.763 mean 0.602 mm | tau 10.5 mN*m T 0.00 N | K 21.8 mN*m/deg
+L  push-rod + flexure pivots + encoder           track RMS 0.334 max 0.748 | load max 0.240 mean 0.100 mm | tau 10.9 mN*m T 0.00 N | K 21.8 mN*m/deg
+# Weak-link study results
+
+## Error budget
+
+| source | max tip error under 0.5 N side load [mm] | tracking RMS (RSS share) [mm] |
+|---|---|---|
+| Cable stretch (0.3 mm rope) | 1.038 | 0.064 |
+| Gearhead backlash (assumed 0.8 deg) | 0.215 | 0.202 |
+| Rod bending + guide play @ full reach | 0.043 | 0.000 |
+| Push-wire compliance | 0.000 | 0.002 |
+| Tremor filter (lag + residual tremor) | 0.136 | 0.388 |
+| Actuator speed cap | 0.000 | 0.019 |
+| Pinky pressure crosstalk (after comp.) | 0.001 | 0.006 |
+| Servo / other residual | 0.055 | 0.055 |
+
+## Fix comparison
+
+| fix | tip err under 0.5 N [mm] | tracking RMS [mm] | joint stiffness [mN·m/°] | neck width [mm] | cost | complexity | sterilisability |
+|---|---|---|---|---|---|---|---|
+| A  baseline: 0.3 mm cable, r 2.5, 4.5 N lock | 1.514 | 0.432 | 4.6 | 6.0 | 1x | low | ok (cable in sealed head) |
+| B  0.45 mm cable | 0.890 | 0.431 | 10.4 | 6.0 | 1x | low | ok; D/d=11 -> fatigue |
+| C

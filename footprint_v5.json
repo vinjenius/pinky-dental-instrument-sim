@@ -1,0 +1,391 @@
+{
+  "budgets": {
+    "v4": {
+      "items": [
+        {
+          "item": "Al shell \u00d813 x 0.6 mm x 120 mm + end caps",
+          "g": 11.9,
+          "basis": "E"
+        },
+        {
+          "item": "bend motor DCX10L 11 g + GPX10 4-stage 8.2 g + encoder ~2 g",
+          "g": 21.2,
+          "basis": "S/E"
+        },
+        {
+          "item": "roll motor, same",
+          "g": 21.2,
+          "basis": "S/E"
+        },
+        {
+          "item": "cable drum, tensioner, roll coupling",
+          "g": 3.0,
+          "basis": "E"
+        },
+        {
+          "item": "lead-screw motor (6 mm) + screw, nut, carriage, coupling",
+          "g": 8.0,
+          "basis": "E"
+        },
+        {
+          "item": "2 electric pivot brakes",
+          "g": 6.0,
+          "basis": "E"
+        },
+        {
+          "item": "PCB (MCU, 3 drivers) + sensors + wiring",
+          "g": 9.5,
+          "basis": "E"
+        },
+        {
+          "item": "neck + head (v4, \u00d88 mm)",
+          "g": 10.0,
+          "basis": "E"
+        },
+        {
+          "item": "cord strain relief",
+          "g": 2.0,
+          "basis": "E"
+        }
+      ],
+      "total_g": 92.8,
+      "diameter_mm": 13.0,
+      "diameter_basis": "\u00d810 mm motor + 2 x 0.6 mm wall + ~1.8 mm channel for cables/wire/leads"
+    },
+    "v5a": {
+      "items": [
+        {
+          "item": "Al shell \u00d813 x 0.6 mm x 120 mm + end caps",
+          "g": 11.9,
+          "basis": "E"
+        },
+        {
+          "item": "bend motor DCX10L 11 g + GPX10 4-stage 8.2 g + encoder ~2 g",
+          "g": 21.2,
+          "basis": "S/E"
+        },
+        {
+          "item": "roll motor, same",
+          "g": 21.2,
+          "basis": "S/E"
+        },
+        {
+          "item": "cable drum, tensioner, roll coupling",
+          "g": 3.0,
+          "basis": "E"
+        },
+        {
+          "item": "4 micro solenoid valves (Lee LHD class, \u00d87 mm, <=4.5 g each): fill, vent (NO), clamp, locks",
+          "g": 18.0,
+          "basis": "S"
+        },
+        {
+          "item": "valve manifold",
+          "g": 2.0,
+          "basis": "E"
+        },
+        {
+          "item": "\u00d87 mm bore cylinder (Al, hard-anodised, OD 9 mm) + caps",
+          "g": 1.7,
+          "basis": "E"
+        },
+        {
+          "item": "piston + \u00d83 mm rod + PTFE seal",
+          "g": 1.4,
+          "basis": "E"
+        },
+        {
+          "item": "air-applied wedge collet rod clamp (\u00d85 mm annular piston)",
+          "g": 2.0,
+          "basis": "E"
+        },
+        {
+          "item": "push-pull wire to the head",
+          "g": 0.5,
+          "basis": "E"
+        },
+        {
+          "item": "pressure sensors x2 + hall position sensor",
+          "g": 0.9,
+          "basis": "E"
+        },
+        {
+          "item": "PCB (MCU, 2 motor + 4 valve drivers) + wiring",
+          "g": 7.5,
+          "basis": "E"
+        },
+        {
+          "item": "neck tube + pulley + shank + sleeve + rod (URDF masses)",
+          "g": 5.5,
+          "basis": "E"
+        },
+        {
+          "item": "roll bearings + pivot bearings",
+          "g": 1.0,
+          "basis": "E"
+        },
+        {
+          "item": "2 wrap-spring pivot locks with \u00d83 mm air-release pistons",
+          "g": 1.6,
+          "basis": "E"
+        },
+        {
+          "item": "2 magnetic joint encoders",
+          "g": 0.4,
+          "basis": "E"
+        },
+        {
+          "item": "return spring + eddy damper + shank strain gauge",
+          "g": 0.6,
+          "basis": "E"
+        },
+        {
+          "item": "air fitting + cord strain relief",
+          "g": 2.0,
+          "basis": "E"
+        }
+      ],
+      "total_g": 102.4,
+      "diameter_mm": 13.0,
+      "diameter_basis": "same \u00d810 mm motors set the diameter; \u00d87 mm valves and \u00d89 mm cylinder fit behind them"
+    },
+    "v5b": {
+      "items": [
+        {
+          "item": "Al shell \u00d810.5 x 0.6 mm x 120 mm + end caps",
+          "g": 9.4,
+          "basis": "E"
+        },
+        {
+          "item": "Bowden terminations, tensioners, neck idler",
+          "g": 3.0,
+          "basis": "E"
+        },
+        {
+          "item": "roll drum (\u00d88 mm) for the roll Bowden pair",
+          "g": 2.0,
+          "basis": "E"
+        },
+        {
+          "item": "3 quick-exhaust valves (piston, clamp, locks)",
+          "g": 3.0,
+          "basis": "E"
+        },
+        {
+          "item": "manifold",
+          "g": 1.0,
+          "basis": "E"
+        },
+        {
+          "item": "\u00d87 mm bore cylinder (Al, hard-anodised, OD 9 mm) + caps",
+          "g": 1.7,
+          "basis": "E"
+        },
+        {
+          "item": "piston + \u00d83 mm rod + PTFE seal",
+          "g": 1.4,
+          "basis": "E"
+        },
+        {
+          "item": "air-applied wedge collet rod clamp (\u00d85 mm annular piston)",
+          "g": 2.0,
+          "basis": "E"
+        },
+        {
+          "item": "push-pull wire to the head",
+          "g": 0.5,
+          "basis": "E"
+        },
+        {
+          "item": "chamber pressure + hall position sensor",
+          "g": 0.6,
+          "basis": "E"
+        },
+        {
+          "item": "sensor PCB (encoders, gauge amp; no drivers) + wiring",
+          "g": 3.5,
+          "basis": "E"
+        },
+        {
+          "item": "neck tube + pulley + shank + sleeve + rod (URDF masses)",
+          "g": 5.5,
+          "basis": "E"
+        },
+        {
+          "item": "roll bearings + pivot bearings",
+          "g": 1.0,
+          "basis": "E"
+        },
+        {
+          "item": "2 wrap-spring pivot locks with \u00d83 mm air-release pistons",
+          "g": 1.6,
+          "basis": "E"
+        },
+        {
+          "item": "2 magnetic joint encoders",
+          "g": 0.4,
+          "basis": "E"
+        },
+        {
+          "item": "return spring + eddy damper + shank strain gauge",
+          "g": 0.6,
+          "basis": "E"
+        },
+        {
+          "item": "cord entry: 3 air lines + 4 Bowden cables + wires strain relief",
+          "g": 3.0,
+          "basis": "E"
+        }
+      ],
+      "total_g": 40.2,
+      "diameter_mm": 10.5,
+      "diameter_basis": "\u00d89 mm air cylinder + 2 x 0.6 mm wall + clearance; front grip zone could taper to ~10 mm"
+    }
+  },
+  "references": {
+    "hand_instrument_g": [
+      10,
+      25
+    ],
+    "hand_instrument_d_mm": [
+      6.5,
+      11.0
+    ],
+    "optimal_hand_g": 15,
+    "optimal_hand_d_mm": 10,
+    "contra_angle_g": [
+      66,
+      98
+    ],
+    "contra_angle_head_d_mm": [
+      8.7,
+      9.8
+    ],
+    "contra_angle_head_h_mm": [
+      11.4,
+      15.5
+    ],
+    "contra_angle_head_h_with_bur_mm": [
+      21.5,
+      22.9
+    ],
+    "molar1_open_mm": [
+      35.1,
+      4.9
+    ],
+    "molar2_open_mm": [
+      29.2,
+      4.7
+    ],
+    "incisal_open_mm": [
+      51.0,
+      6.7
+    ]
+  },
+  "envelope": {
+    "v4": {
+      "parked_bend0": {
+        "length_beyond_handle_mm": 30.089838885885346,
+        "height_mm": 10.868311073543218,
+        "width_mm": 7.750000000000007,
+        "tip_x_mm": 29.688322703695313,
+        "tip_drop_mm": 5.916626316313194
+      },
+      "ext5_bend0": {
+        "length_beyond_handle_mm": 34.45231010631189,
+        "height_mm": 12.664167513217167,
+        "width_mm": 7.750000000000007,
+        "tip_x_mm": 34.21986652644365,
+        "tip_drop_mm": 8.029707143567906
+      },
+      "ext5_bend+20": {
+        "length_beyond_handle_mm": 30.52240326799635,
+        "height_mm": 19.640112078242144,
+        "width_mm": 7.750000000000007,
+        "tip_x_mm": 30.133523021640656,
+        "tip_drop_mm": 15.14509848393414
+      },
+      "ext5_bend+45": {
+        "length_beyond_handle_mm": 22.55076014013657,
+        "height_mm": 25.62912299618475,
+        "width_mm": 7.750000000000007,
+        "tip_x_mm": 22.03395792574936,
+        "tip_drop_mm": 21.389678670067212
+      },
+      "ext5_bend-45": {
+        "length_beyond_handle_mm": 33.62908688378119,
+        "height_mm": 14.300786905409744,
+        "width_mm": 7.750000000000007,
+        "tip_x_mm": 33.389678670067205,
+        "tip_drop_mm": -10.033957925749355
+      },
+      "parked_bend+45": {
+        "length_beyond_handle_mm": 21.21654484404728,
+        "height_mm": 21.050409879387278,
+        "width_mm": 7.750000000000007,
+        "tip_x_mm": 20.3238463415871,
+        "tip_drop_mm": 16.691219521610773
+      },
+      "swept": {
+        "volume_cm3": 10.3685625,
+        "length_mm": 35.50000000000001,
+        "height_mm": 32.25,
+        "width_mm": 43.25000000000001,
+        "z_min_mm": -21.750000000000007,
+        "z_max_mm": 10.499999999999995
+      }
+    },
+    "v5": {
+      "parked_bend0": {
+        "length_beyond_handle_mm": 30.089838885885346,
+        "height_mm": 10.368311073546591,
+        "width_mm": 6.999999999999994,
+        "tip_x_mm": 29.688322703695313,
+        "tip_drop_mm": 5.916626316313194
+      },
+      "ext5_bend0": {
+        "length_beyond_handle_mm": 34.45231010631189,
+        "height_mm": 12.164167513220539,
+        "width_mm": 6.999999999999994,
+        "tip_x_mm": 34.21986652644365,
+        "tip_drop_mm": 8.029707143567906
+      },
+      "ext5_bend+20": {
+        "length_beyond_handle_mm": 30.52240326799635,
+        "height_mm": 19.14011207824552,
+        "width_mm": 6.999999999999994,
+        "tip_x_mm": 30.133523021640684,
+        "tip_drop_mm": 15.145098483934142
+      },
+      "ext5_bend+45": {
+        "length_beyond_handle_mm": 22.55076014013657,
+        "height_mm": 25.129122996188123,
+        "width_mm": 6.999999999999994,
+        "tip_x_mm": 22.03395792574936,
+        "tip_drop_mm": 21.389678670067212
+      },
+      "ext5_bend-45": {
+        "length_beyond_handle_mm": 33.62908688378119,
+        "height_mm": 14.05078690541142,
+        "width_mm": 6.999999999999994,
+        "tip_x_mm": 33.38967867006723,
+        "tip_drop_mm": -10.033957925749355
+      },
+      "parked_bend+45": {
+        "length_beyond_handle_mm": 21.21654484404728,
+        "height_mm": 20.550409879390653,
+        "width_mm": 6.999999999999994,
+        "tip_x_mm": 20.3238463415871,
+        "tip_drop_mm": 16.69121952161077
+      },
+      "swept": {
+        "volume_cm3": 10.215531250000002,
+        "length_mm": 35.50000000000001,
+        "height_mm": 32.25,
+        "width_mm": 43.25000000000001,
+        "z_min_mm": -21.750000000000007,
+        "z_max_mm": 10.499999999999995
+      }
+    }
+  }
+}

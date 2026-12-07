@@ -1,0 +1,212 @@
+{
+ "params": {
+  "cable_d": 0.00045,
+  "pulley_r": 0.0025,
+  "preload": 8.0,
+  "bend_tau_max": 0.04,
+  "backlash_deg": 0.8,
+  "motor_bw": 40.0,
+  "ki": 60.0,
+  "kpc": 0.5,
+  "m_eff": 0.02,
+  "F_max": 5.0,
+  "ext_bw": 45.0,
+  "ext_zeta": 0.8,
+  "ext_ki": 40.0,
+  "v_track": 0.04,
+  "v_retract": 0.3,
+  "motor_fric": 0.1,
+  "spring_F0": 1.0,
+  "spring_k": 50.0,
+  "mu_sleeve": 0.15,
+  "c_short": 6.0,
+  "v_land": 0.05,
+  "p_rate": -25.0,
+  "p_release": 0.4,
+  "p_arm": 0.6,
+  "side_thr": 1.0,
+  "axial_thr": 1.2,
+  "spike_dF": 0.8,
+  "spike_win": 0.02,
+  "watchdog": 0.02,
+  "park_tol": 0.0002
+ },
+ "main": {
+  "bend_rms_deg": 0.699001842484094,
+  "roll_rms_deg": 0.7050033055616981,
+  "ext_rms_mm": 0.25645110579445957,
+  "ext_max_mm": 1.4444018764750761,
+  "tip_rms_mm": 0.4741066493956766,
+  "tip_max_mm": 1.4457473457567502,
+  "tip_under_load_max_mm": 0.2711591811116892,
+  "tip_under_load_mean_mm": 0.14301441124604783,
+  "ext_during_load_mm": 13.375815930788873,
+  "peak_bend_tau_mNm": 26.27836209864123,
+  "bend_tau_limit_mNm": 40.0,
+  "static_bend_tau_under_load_mNm": 12.313845604315688,
+  "peak_net_tension_N": 10.511344839456491,
+  "peak_strand_tension_N": 13.255672419728246,
+  "peak_motor_force_N": 2.3168865092823294,
+  "peak_wire_force_N": 2.5263365034783907,
+  "peak_side_est_N": 0.3682540545324262,
+  "triggers": [
+   {
+    "t": 8.33,
+    "trigger": "release"
+   }
+  ],
+  "parks": [
+   {
+    "t": 8.376000000000001,
+    "parked": true,
+    "after_s": 0.04600000000000115,
+    "reason": "release"
+   }
+  ],
+  "rearms": [
+   {
+    "t": 0.784,
+    "rearmed": true
+   },
+   {
+    "t": 9.167,
+    "rearmed": true
+   }
+  ],
+  "false_triggers": [],
+  "score": 0.7452658305073658
+ },
+ "retract": [
+  {
+   "event": "release",
+   "threshold_reached_ms": 0.0,
+   "park_from_threshold_ms": 97.00000000000009,
+   "detect_ms": 31.00000000000003,
+   "trigger": "release",
+   "park_ms": 97.00000000000009,
+   "stroke_ms": 66.00000000000006,
+   "peak_rod_speed_mm_s": 305.6119831141458,
+   "peak_motor_force_N": 2.123945471141755,
+   "peak_wire_force_N": 1.704808278050159,
+   "peak_bend_tau_mNm": 2.185531909179568,
+   "peak_tip_load_N": 0.0,
+   "final_q_mm": -7.172794963624117e-18
+  },
+  {
+   "event": "side_ramp",
+   "threshold_reached_ms": 100.0,
+   "park_from_threshold_ms": 50.000000000000014,
+   "detect_ms": 89.00000000000009,
+   "trigger": "axial_overforce",
+   "park_ms": 150.00000000000003,
+   "stroke_ms": 60.99999999999994,
+   "peak_rod_speed_mm_s": 581.224195809761,
+   "peak_motor_force_N": 2.215662686837925,
+   "peak_wire_force_N": 2.922109109783147,
+   "peak_bend_tau_mNm": 33.17534053005127,
+   "peak_tip_load_N": 2.0,
+   "final_q_mm": -3.511044111919338e-17
+  },
+  {
+   "event": "axial_ramp",
+   "threshold_reached_ms": 96.0,
+   "park_from_threshold_ms": 65.00000000000003,
+   "detect_ms": 111.0000000000001,
+   "trigger": "force_spike",
+   "park_ms": 161.00000000000003,
+   "stroke_ms": 49.999999999999936,
+   "peak_rod_speed_mm_s": 314.0646260042679,
+   "peak_motor_force_N": 3.4575920279286647,
+   "peak_wire_force_N": 3.103578748569881,
+   "peak_bend_tau_mNm": 5.272447181949676,
+   "peak_tip_load_N": 2.5,
+   "final_q_mm": -5.981451212037799e-17
+  },
+  {
+   "event": "spike",
+   "threshold_reached_ms": 0.0,
+   "park_from_threshold_ms": 65.00000000000006,
+   "detect_ms": 2.0000000000000018,
+   "trigger": "side_overforce",
+   "park_ms": 65.00000000000006,
+   "stroke_ms": 63.00000000000006,
+   "peak_rod_speed_mm_s": 594.497357718065,
+   "peak_motor_force_N": 2.123945471141755,
+   "peak_wire_force_N": 3.4715844128752824,
+   "peak_bend_tau_mNm": 40.0,
+   "peak_tip_load_N": 1.0,
+   "final_q_mm": -1.2041683984081579e-17
+  },
+  {
+   "event": "signal_loss",
+   "threshold_reached_ms": 0.0,
+   "park_from_threshold_ms": 90.00000000000009,
+   "detect_ms": 20.000000000000018,
+   "trigger": "signal_loss",
+   "park_ms": 90.00000000000009,
+   "stroke_ms": 70.00000000000006,
+   "peak_rod_speed_mm_s": 305.463375097653,
+   "peak_motor_force_N": 2.123945471141755,
+   "peak_wire_force_N": 1.704808278050159,
+   "peak_bend_tau_mNm": 2.185531909179568,
+   "peak_tip_load_N": 0.0,
+   "final_q_mm": -4.159713284982382e-18
+  },
+  {
+   "event": "power_loss",
+   "threshold_reached_ms": 0.0,
+   "park_from_threshold_ms": 86.30000000000004,
+   "detect_ms": 0.0,
+   "trigger": "power_loss",
+   "park_ms": 86.30000000000004,
+   "stroke_ms": 86.30000000000004,
+   "peak_rod_speed_mm_s": 204.0730490951624,
+   "peak_motor_force_N": 2.123945471141755,
+   "peak_wire_force_N": 1.704808278050159,
+   "peak_bend_tau_mNm": 2.185531909179568,
+   "peak_tip_load_N": 0.0,
+   "final_q_mm": -1.0775900885430105e-17
+  },
+  {
+   "event": "power_loss+0.5N_side",
+   "threshold_reached_ms": 0.0,
+   "park_from_threshold_ms": 73.7000000000001,
+   "detect_ms": 0.0,
+   "trigger": "power_loss",
+   "park_ms": 73.7000000000001,
+   "stroke_ms": 73.7000000000001,
+   "peak_rod_speed_mm_s": 352.46136773014666,
+   "peak_motor_force_N": 2.191671316158577,
+   "peak_wire_force_N": 2.4856761026167318,
+   "peak_bend_tau_mNm": 22.526344803502074,
+   "peak_tip_load_N": 0.5,
+   "final_q_mm": -3.2206127692749606e-17
+  }
+ ],
+ "collision_sweep": {
+  "poses": 300,
+  "contact_points": 0,
+  "min_clearance_mm": {
+   "rod-handle": 12.971752570605858,
+   "rod-neck": 1.062683637969076,
+   "tiplink-handle": 7.500621581540672
+  },
+  "worst_pose_roll_bend_ext": {
+   "rod-handle": [
+    -90,
+    45.0,
+    0.0
+   ],
+   "rod-neck": [
+    -90,
+    45.0,
+    0.0
+   ],
+   "tiplink-handle": [
+    45,
+    -45.0,
+    0.0
+   ]
+  }
+ }
+}

@@ -1,0 +1,106 @@
+{
+  "config": {
+    "notch": [
+      8.8,
+      11.2
+    ],
+    "notch_q": 1.5,
+    "lpf_order": 0,
+    "fc": null,
+    "deadband_deg": 0.0,
+    "kp": 0.3,
+    "kd": 1.0,
+    "ext_order": 0,
+    "ext_fc": null,
+    "ext_notch": [
+      8.8,
+      11.2
+    ],
+    "ext_kp": 1.0,
+    "ext_kd": 1.0,
+    "decouple": "commanded",
+    "xtalk_comp": true
+  },
+  "metrics": {
+    "bend": {
+      "rms_err": 0.7591937262876506,
+      "max_err": 1.7681674068580913,
+      "servo_rms": 0.09280382914208919,
+      "tremor_atten_dB": 20.0150213091353,
+      "peak_effort": 0.009015609677092319,
+      "effort_limit": 0.03,
+      "saturated_pct": 0.0,
+      "limit_hits": 0,
+      "unit": "deg"
+    },
+    "roll": {
+      "rms_err": 0.7783316346056312,
+      "max_err": 1.535165074948841,
+      "servo_rms": 0.16962165215139502,
+      "tremor_atten_dB": 23.11244820113671,
+      "peak_effort": 0.006754999179111029,
+      "effort_limit": 0.02,
+      "saturated_pct": 0.0,
+      "limit_hits": 0,
+      "unit": "deg"
+    },
+    "ext": {
+      "rms_err": 0.09683994002168107,
+      "max_err": 0.39627565019601985,
+      "servo_rms": 0.020643578240734074,
+      "tremor_atten_dB": 21.099347832118877,
+      "peak_effort": 0.5063788771295769,
+      "effort_limit": 3.0,
+      "saturated_pct": 0.0,
+      "limit_hits": 0,
+      "unit": "mm"
+    },
+    "tip_err_rms_mm": 0.3935608308260344,
+    "tip_err_max_mm": 0.9122754610369858,
+    "tip_err_compliant_rms_mm": 0.519145868720391,
+    "tip_err_compliant_max_mm": 1.2021386745724425,
+    "under_lateral_0.5N": {
+      "tip_defl_compliant_max_mm": 0.8957624060033255,
+      "bend_servo_err_max_deg": 0.2912231411833943,
+      "peak_tau_bend_mNm": 9.01560967709232
+    },
+    "under_axial_0.5N": {
+      "tip_defl_compliant_max_mm": 0.12088453036047052,
+      "ext_servo_err_max_mm": 0.08682953209519784,
+      "peak_rod_force_N": 0.5063788771295769,
+      "ext_during_mm": 8.4889333275303
+    },
+    "actuators": {
+      "translation_motor_peak_N": 0.6979372780068936,
+      "rod_force_peak_N": 0.5063788771295769,
+      "wire_to_bend_torque_peak_mNm": 0.2531894385647884,
+      "rotation_drum_torque_peak_mNm": 7.212487741673855,
+      "extension_speed_peak_mm_s": 20.00000000000092
+    },
+    "tendon": {
+      "peak_net_tension_N": 3.6062438708369275,
+      "tensioner": "lock",
+      "spring_preload_N": 4.5,
+      "slack_margin_N": 2.6968780645815364,
+      "peak_strand_tension_N": 6.3031219354184636,
+      "joint_stiffness_lock_mNm_per_deg": 4.626377063010636,
+      "joint_stiffness_live_spring_mNm_per_deg": 2.3664736860755817,
+      "compliance_err_lock_deg": 1.9487407866459916,
+      "compliance_err_live_spring_deg": 3.809723188616251,
+      "wire_stiffness_N_per_mm": 22.27450896576711,
+      "coupling_mm_per_deg": 0.008726646259971648,
+      "coupling_full_bend_mm": 0.39269908169872414
+    },
+    "self_contact_points": 0,
+    "score": 0.3935608308260344,
+    "collision_sweep": {
+      "poses": 180,
+      "contact_points": 0,
+      "min_clearance_mm": {
+        "rod-handle": 12.264642337740952,
+        "rod-neck": 0.2649026765550282,
+        "tiplink-handle": 7.499998822446248
+      }
+    }
+  }
+}

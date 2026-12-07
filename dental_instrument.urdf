@@ -1,0 +1,68 @@
+<?xml version="1.0"?>
+<!-- Dental hand instrument with 2-DOF cable-driven neck (concept v1).
+     Units: m, kg. Base frame at back of handle, +X toward patient, +Z up.
+     Joint index 0 = neck_roll  (about handle axis X, driven via roll drive)
+     Joint index 1 = neck_bend  (pitch about Y at the neck pulley, cable/tendon driven)
+     Joint index 2 = tip_point_joint (fixed, frame at the working tip end) -->
+<robot name="dental_cable_neck_instrument">
+  <material name="alu"><color rgba="0.72 0.74 0.78 1"/></material>
+  <material name="steel"><color rgba="0.55 0.57 0.60 1"/></material>
+  <material name="pulley"><color rgba="0.85 0.55 0.15 1"/></material>
+  <material name="tipc"><color rgba="0.20 0.45 0.85 1"/></material>
+  <material name="red"><color rgba="0.9 0.1 0.1 1"/></material>
+
+  <!-- HANDLE (base link, fixed in the sim = hand grip). 135 mm x 9 mm, Al shell
+       + rotation motor/drum (rear), translation motor/tensioner (middle): 45.0 g -->
+  <link name="handle">
+    <inertial><origin xyz="0.0675 0 0" rpy="0 0 0"/><mass value="0.045"/><inertia ixx="4.5562e-07" ixy="0.0000e+00" ixz="-4.1709e-21" iyy="6.8572e-05" iyz="0.0000e+00" izz="6.8572e-05"/></inertial>
+    <visual><origin xyz="0.0675 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.0045" length="0.135"/></geometry><material name="alu"/></visual>
+    <collision><origin xyz="0.0675 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.0045" length="0.135"/></geometry></collision>
+  </link>
+
+  <!-- J0 neck_roll: rotation about the handle axis (+X) at the handle/neck interface,
+       x = 135 mm from the back of the handle. Limit +/-90 deg. -->
+  <joint name="neck_roll" type="revolute">
+    <parent link="handle"/><child link="neck"/>
+    <origin xyz="0.135 0 0" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-1.5708" upper="1.5708" effort="0.02" velocity="3.0"/>
+    <dynamics damping="5e-06" friction="0.0"/>
+  </joint>
+
+  <!-- NECK: steel tube 12 mm x 6 mm, carries the antagonistic cable pair: 2.68 g -->
+  <link name="neck">
+    <inertial><origin xyz="0.006 0 0" rpy="0 0 0"/><mass value="0.00268041"/><inertia ixx="1.2062e-08" ixy="0.0000e+00" ixz="-1.6002e-24" iyy="3.8196e-08" iyz="0.0000e+00" izz="3.8196e-08"/></inertial>
+    <visual><origin xyz="0.006 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.003" length="0.012"/></geometry><material name="steel"/></visual>
+    <collision><origin xyz="0.006 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.003" length="0.012"/></geometry></collision>
+  </link>
+
+  <!-- J1 neck_bend: pitch about +Y at the pulley centre, 12 mm beyond J0.
+       Positive angle bends the tip DOWN (-Z). Limit +/-45 deg. Pulley radius 2.5 mm. -->
+  <joint name="neck_bend" type="revolute">
+    <parent link="neck"/><child link="tip_link"/>
+    <origin xyz="0.012 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-0.7854" upper="0.7854" effort="0.03" velocity="3.0"/>
+    <dynamics damping="5e-06" friction="0.0"/>
+  </joint>
+
+  <!-- TIP LINK: pulley + 4 mm shank + 18 mm working tip bent down 25 deg: 0.86 g -->
+  <link name="tip_link">
+    <inertial><origin xyz="0.00388645 0 -0.00111191" rpy="0 0 0"/><mass value="0.000859592"/><inertia ixx="5.0279e-09" ixy="0.0000e+00" ixz="1.0490e-08" iyy="3.5814e-08" iyz="-2.3152e-26" izz="3.1658e-08"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.0025" length="0.003"/></geometry><material name="pulley"/></visual>
+    <visual><origin xyz="0.002 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.0012" length="0.004"/></geometry><material name="steel"/></visual>
+    <visual><origin xyz="0.0121568 0 -0.00380356" rpy="0 2.00713 0"/><geometry><cylinder radius="0.00075" length="0.018"/></geometry><material name="tipc"/></visual>
+    <collision><origin xyz="0 0 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.0025" length="0.003"/></geometry></collision>
+    <collision><origin xyz="0.0121568 0 -0.00380356" rpy="0 2.00713 0"/><geometry><cylinder radius="0.00075" length="0.018"/></geometry></collision>
+  </link>
+
+  <!-- J2 fixed marker at the working end of the tip (for tip-position error) -->
+  <joint name="tip_point_joint" type="fixed">
+    <parent link="tip_link"/><child link="tip_point"/>
+    <origin xyz="0.0203135 0 -0.00760713" rpy="0 0 0"/>
+  </joint>
+  <link name="tip_point">
+    <inertial><origin xyz="0 0 0"/><mass value="1e-6"/><inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1e-12"/></inertial>
+    <visual><geometry><sphere radius="0.0008"/></geometry><material name="red"/></visual>
+  </link>
+</robot>

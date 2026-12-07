@@ -1,0 +1,31 @@
+pybullet build time: Jan 29 2025 23:17:20
+a {"layout": "a", "mode": "brake", "tip_rms_free_mm": 0.3494789455801374, "tip_max_free_mm": 1.0460590007185109, "bend_rms_deg": 0.839940549711186, "roll_rms_deg": 0.4499300157827978, "ext_rms_mm": 0.1373126496939176, "tip_side_z_4N_max_mm": 0.190055850042868, "tip_side_y_4N_max_mm": 0.2911864874201924, "tip_axial_3N_max_mm": 0.12867246969762358, "tip_pullout_4N_max_mm": 0.3167858993723689, "ext_during_cut_mm": 4.962798339826407, "ext_min_during_axial_mm": 4.8975666725489715, "ext_max_during_pull_mm": 5.163070293098721, "peak_bend_tau_mNm": 62.76425309466101, "peak_roll_tau_mNm": 52.9029635545642, "peak_chamber_bar_g": 1.1282704278649802, "peak_wire_N": 5.482615023925898, "peak_clamp_N": 2.893589750613109, "air_used_Nl_10s": 0.00873696103672296, "lock_fraction_hold": 0.9574140584915342, "triggers": [{"t": 8.329, "trigger": "release"}], "false_triggers": []}
+   release release 31.00000000000003 39.000000000000036 5.0
+   signal_loss signal_loss 20.000000000000018 55.00000000000005 5.0
+   power_loss power_loss 0.0 54.30000000000001 5.0
+   air_loss air_loss 12.00000000000001 55.00000000000005 5.0
+   power_loss+4N_side power_loss 0.0 30.850000000000044 4.91
+   release+4N_side release 31.00000000000003 26.00000000000002 4.92
+   power_loss-4N_side power_loss 0.0 None 5.5
+   release-4N_side release 31.00000000000003 None 5.5
+   release-5.9N_side release 31.00000000000003 None 5.5
+   power_loss+5.9N_side power_loss 0.0 22.350000000000094 4.79
+   side_trip side_overforce 369.0000000000001 22.999999999999908 5.0
+   axial_trip axial_overforce 253.0000000000001 16.999999999999904 5.0
+   axial_breakaway position_fault 405.0000000000001 12.00000000000001 5.0
+   spike force_spike 0.0 32.00000000000003 5.0
+b {"layout": "b", "mode": "brake", "tip_rms_free_mm": 0.4759514314901828, "tip_max_free_mm": 1.9346460538957462, "bend_rms_deg": 1.178940465876779, "roll_rms_deg": 0.5658435138505289, "ext_rms_mm": 0.1821180544888865, "tip_side_z_4N_max_mm": 0.2738173531047262, "tip_side_y_4N_max_mm": 0.3756375439699074, "tip_axial_3N_max_mm": 0.36270673920746155, "tip_pullout_4N_max_mm": 0.3958927934888877, "ext_during_cut_mm": 4.927118998337643, "ext_min_during_axial_mm": 4.860950586632214, "ext_max_during_pull_mm": 5.128104453283302, "peak_bend_tau_mNm": 73.55771967223463, "peak_roll_tau_mNm": 52.649810351523854, "peak_chamber_bar_g": 1.1822495694482091, "peak_wire_N": 5.47879765174289, "peak_clamp_N": 2.9082756289237164, "air_used_Nl_10s": 0.028998418176933136, "lock_fraction_hold": 0.956900974858902, "triggers": [{"t": 8.329, "trigger": "release"}], "false_triggers": []}
+   release release 31.00000000000003 62.00000000000006 5.0
+   signal_loss signal_loss 20.000000000000018 73.00000000000007 5.0
+   power_loss power_loss 0.0 71.90000000000008 5.0
+   air_loss air_loss 12.00000000000001 74.00000000000007 5.0
+   power_loss+4N_side power_loss 0.0 44.80000000000006 5.0
+   release+4N_side release 31.00000000000003 43.000000000000036 5.01
+   power_loss-4N_side power_loss 0.0 None 5.5
+   release-4N_side release 31.00000000000003 None 5.5
+   release-5.9N_side release 31.00000000000003 None 5.5
+   power_loss+5.9N_side position_fault -278.99999999999994 22.00000000000002 -0.0
+   side_trip side_overforce 369.0000000000001 28.999999999999915 5.0
+   axial_trip axial_overforce 253.0000000000001 19.999999999999908 5.0
+   axial_breakaway position_fault 263.0 20.000000000000018 5.0
+   spike force_spike 0.0 40.000000000000036 5.0

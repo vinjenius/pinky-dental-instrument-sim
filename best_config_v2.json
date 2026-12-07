@@ -1,0 +1,22 @@
+{
+  "notch": [
+    8.8,
+    11.2
+  ],
+  "notch_q": 1.5,
+  "lpf_order": 0,
+  "fc": null,
+  "deadband_deg": 0.0,
+  "kp": 0.3,
+  "kd": 1.0,
+  "ext_order": 0,
+  "ext_fc": null,
+  "ext_notch": [
+    8.8,
+    11.2
+  ],
+  "ext_kp": 1.0,
+  "ext_kd": 1.0,
+  "decouple": "commanded",
+  "xtalk_comp": true
+}

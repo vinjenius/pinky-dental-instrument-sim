@@ -1,0 +1,75 @@
+<?xml version="1.0"?>
+<!-- Dental instrument v2: 3-DOF neck/tip. Units m, kg. Base frame at back of handle, +X to patient, +Z up.
+     J0 neck_roll   revolute  about X  (roll drive)
+     J1 neck_bend   revolute  about Y  (cable/pulley, rotation motor drum at rear; spring-preloaded then locked)
+     J2 tip_extend  prismatic along the 25-deg tip axis (translation motor via push-pull wire through the neck)
+     J3 tip_point_joint fixed marker at the working end of the telescoping rod -->
+<robot name="dental_cable_neck_instrument_v2">
+  <material name="alu"><color rgba="0.72 0.74 0.78 1"/></material>
+  <material name="steel"><color rgba="0.55 0.57 0.60 1"/></material>
+  <material name="pulley"><color rgba="0.85 0.55 0.15 1"/></material>
+  <material name="sleeve"><color rgba="0.30 0.30 0.35 1"/></material>
+  <material name="tipc"><color rgba="0.20 0.45 0.85 1"/></material>
+  <material name="red"><color rgba="0.9 0.1 0.1 1"/></material>
+
+  <!-- HANDLE 135 x 9 mm, 51 g incl. rotation motor + drum, translation motor, spring tensioner -->
+  <link name="handle">
+    <inertial><origin xyz="0.0675 0 0" rpy="0 0 0"/><mass value="0.051"/><inertia ixx="5.1637e-07" ixy="0.0000e+00" ixz="-4.7270e-21" iyy="7.7714e-05" iyz="0.0000e+00" izz="7.7714e-05"/></inertial>
+    <visual><origin xyz="0.0675 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.0045" length="0.135"/></geometry><material name="alu"/></visual>
+    <collision><origin xyz="0.0675 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.0045" length="0.135"/></geometry></collision>
+  </link>
+
+  <!-- J0 at x = 135 mm, +/-90 deg -->
+  <joint name="neck_roll" type="revolute">
+    <parent link="handle"/><child link="neck"/>
+    <origin xyz="0.135 0 0" rpy="0 0 0"/><axis xyz="1 0 0"/>
+    <limit lower="-1.5708" upper="1.5708" effort="0.02" velocity="3.0"/>
+    <dynamics damping="5e-06" friction="0.0"/>
+  </joint>
+  <link name="neck">
+    <inertial><origin xyz="0.006 0 0" rpy="0 0 0"/><mass value="0.00268041"/><inertia ixx="1.2062e-08" ixy="0.0000e+00" ixz="-1.6002e-24" iyy="3.8196e-08" iyz="0.0000e+00" izz="3.8196e-08"/></inertial>
+    <visual><origin xyz="0.006 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.003" length="0.012"/></geometry><material name="steel"/></visual>
+    <collision><origin xyz="0.006 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.003" length="0.012"/></geometry></collision>
+  </link>
+
+  <!-- J1 at the pulley centre, 12 mm past J0, +/-45 deg (+ = tip down) -->
+  <joint name="neck_bend" type="revolute">
+    <parent link="neck"/><child link="tip_link"/>
+    <origin xyz="0.012 0 0" rpy="0 0 0"/><axis xyz="0 1 0"/>
+    <limit lower="-0.7854" upper="0.7854" effort="0.03" velocity="3.0"/>
+    <dynamics damping="5e-06" friction="0.0"/>
+  </joint>
+  <!-- pulley + shank + fixed 12 mm guide sleeve (2.0 mm OD) on the 25-deg tip axis: 0.78 g -->
+  <link name="tip_link">
+    <inertial><origin xyz="0.0024467 0 -0.000558921" rpy="0 0 0"/><mass value="0.000780296"/><inertia ixx="2.4881e-09" ixy="0.0000e+00" ixz="3.8231e-09" iyy="1.5886e-08" iyz="-2.3152e-26" izz="1.4285e-08"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.0025" length="0.003"/></geometry><material name="pulley"/></visual>
+    <visual><origin xyz="0.002 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.0012" length="0.004"/></geometry><material name="steel"/></visual>
+    <visual><origin xyz="0.00943785 0 -0.00253571" rpy="0 2.00713 0"/><geometry><cylinder radius="0.001" length="0.012"/></geometry><material name="sleeve"/></visual>
+    <collision><origin xyz="0 0 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.0025" length="0.003"/></geometry></collision>
+    <collision><origin xyz="0.00943785 0 -0.00253571" rpy="0 2.00713 0"/><geometry><cylinder radius="0.001" length="0.012"/></geometry></collision>
+  </link>
+
+  <!-- J2 tip_extend: origin at the sleeve entry (4 mm past the pulley centre), frame pitched by the
+       25-deg tip angle so local +X = tip axis. 0 = retracted (6 mm exposed), 9 mm hardware stroke.
+       At full stroke the rod still overlaps the sleeve by 3 mm (guide-length concern, see report). -->
+  <joint name="tip_extend" type="prismatic">
+    <parent link="tip_link"/><child link="tip_rod"/>
+    <origin xyz="0.004 0 0" rpy="0 0.43633 0"/><axis xyz="1 0 0"/>
+    <limit lower="0.0" upper="0.009" effort="3.0" velocity="0.02"/>
+    <dynamics damping="0.01" friction="0.0"/>
+  </joint>
+  <!-- telescoping rod 1.2 mm x 18 mm steel: 0.161 g -->
+  <link name="tip_rod">
+    <inertial><origin xyz="0.009 0 0" rpy="0 0 0"/><mass value="0.000160824"/><inertia ixx="2.8948e-11" ixy="0.0000e+00" ixz="-2.6500e-25" iyy="4.3567e-09" iyz="0.0000e+00" izz="4.3567e-09"/></inertial>
+    <visual><origin xyz="0.009 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.0006" length="0.018"/></geometry><material name="tipc"/></visual>
+    <collision><origin xyz="0.009 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.0006" length="0.018"/></geometry></collision>
+  </link>
+
+  <joint name="tip_point_joint" type="fixed">
+    <parent link="tip_rod"/><child link="tip_point"/><origin xyz="0.018 0 0" rpy="0 0 0"/>
+  </joint>
+  <link name="tip_point">
+    <inertial><origin xyz="0 0 0"/><mass value="1e-6"/><inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1e-12"/></inertial>
+    <visual><geometry><sphere radius="0.0007"/></geometry><material name="red"/></visual>
+  </link>
+</robot>
